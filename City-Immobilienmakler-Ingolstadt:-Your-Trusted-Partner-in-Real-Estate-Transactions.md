@@ -15,7 +15,7 @@ What sets us apart is our unwavering commitment to excellence. Mrs. Senada Spitz
 
 ## Why Choose City Immobilienmakler Ingolstadt:
 
-# Expert Guidance: Benefit from the expertise of Mrs. Senada Spitzenberger and our experienced team, who guide you through every aspect of real estate transactions.
+### # Expert Guidance: Benefit from the expertise of Mrs. Senada Spitzenberger and our experienced team, who guide you through every aspect of real estate transactions.
 
 # Accurate Valuation: Rely on our precise property valuation services, ensuring that you make well-informed decisions based on accurate market assessments.
 
