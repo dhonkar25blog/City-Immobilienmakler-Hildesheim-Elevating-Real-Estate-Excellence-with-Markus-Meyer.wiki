@@ -17,11 +17,11 @@ What sets us apart is our unwavering commitment to excellence. Mrs. Senada Spitz
 
 ### # Expert Guidance: Benefit from the expertise of Mrs. Senada Spitzenberger and our experienced team, who guide you through every aspect of real estate transactions.
 
-# Accurate Valuation: Rely on our precise property valuation services, ensuring that you make well-informed decisions based on accurate market assessments.
+### # Accurate Valuation: Rely on our precise property valuation services, ensuring that you make well-informed decisions based on accurate market assessments.
 
-# Global Perspective: Embrace the opportunity to work with an agency that understands the needs of both local residents and international clients, offering a global perspective on real estate investments.
+### # Global Perspective: Embrace the opportunity to work with an agency that understands the needs of both local residents and international clients, offering a global perspective on real estate investments.
 
-# Personalized Service: Experience personalized and dedicated service, tailored to meet your specific requirements and preferences.
+### # Personalized Service: Experience personalized and dedicated service, tailored to meet your specific requirements and preferences.
 
 At City Immobilienmakler Ingolstadt, we are not just real estate agents; we are your partners in finding the perfect property or selling your existing one. Entrust us with your real estate needs, and let us guide you toward a successful and satisfying real estate experience. Connect with us today and embark on a journey to discover the endless possibilities in the world of real estate.
 
